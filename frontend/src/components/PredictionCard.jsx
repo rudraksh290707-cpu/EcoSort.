@@ -40,11 +40,6 @@ function PredictionCard({ prediction, loading }) {
           </h2>
 
 
-          <p className="text-center text-green-600 mt-2 font-semibold">
-            Confidence: {prediction.confidence}
-          </p>
-
-
           <p className="text-center text-blue-600 mt-2 font-bold">
             Category: {prediction.category}
           </p>

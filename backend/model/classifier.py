@@ -80,7 +80,6 @@ def predict_image(img_path):
     # Get predictions
     predictions = model.predict(img_array)
 
-
     # Decode predictions
     results = decode_predictions(
         predictions,

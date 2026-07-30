@@ -61,12 +61,17 @@ export function AppProvider({ children }) {
     addWaste();
   };
 
+  const deleteScan = (id) => {
+    setScanHistory((prev) => prev.filter((scan) => scan.id !== id));
+  };
+
   return (
     <AppContext.Provider
       value={{
         stats,
         scanHistory,
         addScan,
+        deleteScan,
       }}
     >
       {children}

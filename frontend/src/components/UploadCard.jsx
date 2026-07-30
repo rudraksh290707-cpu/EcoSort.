@@ -25,7 +25,7 @@ function UploadCard({
           <>
             <FaCloudUploadAlt
               size={70}
-              className="text-green-600"
+              className="text-blue-600"
             />
 
             <p className="mt-6 text-gray-500 text-center">
@@ -34,9 +34,9 @@ function UploadCard({
           </>
         )}
 
-        <label className="mt-8 bg-green-600 text-white px-6 py-3 rounded-xl cursor-pointer hover:bg-green-700 transition">
+        <label className="mt-8 bg-black text-white text-lg font-semibold w-64 px-6 py-3 rounded-full cursor-pointer hover:bg-gray-800 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
 
-          Choose Image
+          🖼️ Choose Image
 
           <input
             type="file"
@@ -49,7 +49,7 @@ function UploadCard({
 
         <button
           onClick={openCamera}
-          className="mt-4 bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-xl flex items-center gap-2 transition"
+          className="mt-4 bg-black hover:bg-gray-800 text-white text-lg font-semibold w-64 px-6 py-3 rounded-full shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
         >
           <FaCamera />
 
@@ -58,9 +58,9 @@ function UploadCard({
 
         <button
           onClick={analyzeImage}
-          className="mt-4 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition"
+          className="mt-4 bg-black hover:bg-gray-800 text-white text-lg font-semibold w-64 px-6 py-3 rounded-full shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
         >
-          Analyze Image
+          ✧₊⁺ Analyze Image
         </button>
 
       </div>

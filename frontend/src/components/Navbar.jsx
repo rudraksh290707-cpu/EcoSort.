@@ -48,20 +48,20 @@ function Navbar() {
       >
 
 
-        <Link to="/" className="hover:text-green-600">
+        <Link to="/" className="px-4 py-2 rounded-full hover:bg-white/15 hover:text-[#4ade80] transition-all duration-300">
           Home
         </Link>
 
 
-        <Link to="/dashboard" className="hover:text-green-600">
+        <Link to="/dashboard" className="px-4 py-2 rounded-full hover:bg-white/15 hover:text-[#4ade80] transition-all duration-300">
           Dashboard
         </Link>
-        <Link to="/classifier" className="hover:text-green-600">
+        <Link to="/classifier" className="px-4 py-2 rounded-full hover:bg-white/15 hover:text-[#4ade80] transition-all duration-300">
           AI Classifier
         </Link>
         <Link
           to="/map"
-          className="hover:text-green-600"
+          className="px-4 py-2 rounded-full hover:bg-white/15 hover:text-[#4ade80] transition-all duration-300"
         >
           Smart Maps
         </Link>
