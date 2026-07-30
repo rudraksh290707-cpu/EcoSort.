@@ -21,7 +21,7 @@ function ScanHistory() {
 
       ) : (
 
-        <div className="space-y-4">
+        <div className="space-y-4 max-h-[400px] overflow-y-auto pr-2 custom-scrollbar">
 
           {scanHistory.map((scan) => (
 

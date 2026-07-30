@@ -59,49 +59,52 @@ function WasteChart() {
   ];
 
   return (
-    <div className="bg-white rounded-2xl shadow-lg p-6">
+    <div className="bg-white rounded-3xl shadow-lg p-6 h-full flex flex-col">
 
       <h2 className="text-2xl font-bold mb-5">
         AI Waste Classification Distribution
       </h2>
 
-      {scanHistory.length === 0 ? (
-        <ResponsiveContainer width="100%" height={320}>
-          <PieChart>
-            <Pie
-              data={[{ name: "No Data", value: 1 }]}
-              dataKey="value"
-              nameKey="name"
-              outerRadius={110}
-              fill="#e5e7eb"
-              stroke="none"
-            />
-            <Tooltip formatter={() => ["No scans yet", "Status"]} />
-            <Legend />
-          </PieChart>
-        </ResponsiveContainer>
-      ) : (
-        <ResponsiveContainer width="100%" height={320}>
-          <PieChart>
-            <Pie
-              data={data}
-              dataKey="value"
-              nameKey="name"
-              outerRadius={110}
-              label
-            >
-              {data.map((entry, index) => (
-                <Cell
-                  key={index}
-                  fill={COLORS[index % COLORS.length]}
-                />
-              ))}
-            </Pie>
-            <Tooltip />
-            <Legend />
-          </PieChart>
-        </ResponsiveContainer>
-      )}
+      <div className="flex-grow flex items-center justify-center">
+        {scanHistory.length === 0 ? (
+          <ResponsiveContainer width="100%" height={320}>
+            <PieChart>
+              <Pie
+                data={[{ name: "No Data", value: 1 }]}
+                dataKey="value"
+                nameKey="name"
+                outerRadius={110}
+                fill="#e5e7eb"
+                stroke="none"
+              />
+              <Tooltip formatter={() => ["No scans yet", "Status"]} />
+              <Legend layout="vertical" verticalAlign="middle" align="right" />
+            </PieChart>
+          </ResponsiveContainer>
+        ) : (
+          <ResponsiveContainer width="100%" height={320}>
+            <PieChart>
+              <Pie
+                data={data}
+                dataKey="value"
+                nameKey="name"
+                outerRadius={140}
+                label
+                labelLine={false}
+              >
+                {data.map((entry, index) => (
+                  <Cell
+                    key={index}
+                    fill={COLORS[index % COLORS.length]}
+                  />
+                ))}
+              </Pie>
+              <Tooltip />
+              <Legend layout="vertical" verticalAlign="middle" align="right" />
+            </PieChart>
+          </ResponsiveContainer>
+        )}
+      </div>
 
     </div>
   );
